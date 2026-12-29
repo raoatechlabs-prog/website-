@@ -52,6 +52,17 @@ export const profiles: Profile[] = [
       'Temitope holds a B.Sc. in Computer Science from Olabisi Onabanjo University (OOU) and is an ISTQB Certified Software Tester, reflecting international competence in software delivery best practices and quality engineering.',
     ],
   },
+  {
+    name: 'Duvie Dafinone',
+    role: 'Board Advisor',
+    photo: 'duvie-profile',
+    bio: [
+      'Mr. Duvie Dafinone is a seasoned finance, governance, and technology transformation leader with over 35 years of experience helping organisations improve margins, strengthen internal controls, and scale through resilient systems. His work sits at the intersection of financial discipline, operational delivery, and pragmatic technology change.',
+      'As a Partner at Crowe Dafinone, he has held senior executive accountability across audit, consulting, internal operations, and group governance. He has led assurance engagements for more than 40 organisations—including subsidiaries of internationally listed companies—advising boards on reporting integrity, internal controls, regulatory compliance, and enterprise risk. He also serves as the firm’s Chief Technology Officer (CTO), spearheading IT policy and enterprise-wide digital transformation.',
+      'Earlier in his career, Mr. Dafinone founded and scaled a financial software consulting practice, delivering over 250 Sage accounting and payroll implementations and cultivating more than 70 recurring client relationships. He has also directed payroll outsourcing operations for both multinational and local enterprises, maintaining rigorous standards across compliance, business continuity, data integrity, and service delivery.',
+      'Holding both UK and Nigerian Chartered Accountancy credentials alongside extensive board and committee experience, Mr. Dafinone brings commercially grounded oversight to Raoatech’s leadership, founder, and strategic initiatives—particularly in financial governance, regulatory readiness, and scalable digital transformation.',
+    ],
+  },
 ]
 
 export const leadership: Person[] = [
